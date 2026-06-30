@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "video_title": "Introduction to OOP",
+      "timestamp_seconds": 12,
+      "extracted_text": "Course objectives\nUnderstand classes\nUnderstand inheritance",
+      "caption": "In this lesson we will introduce object oriented programming concepts.",
+      "url": "https://www.youtube.com/watch?v=example",
+      "engine": "tesseract",
+      "frame": "claude-frames/1-example-second-12.jpg",
+      "frame_url": "/local-file/claude-frames/1-example-second-12.jpg"
+    }
+  ],
+  "summary": [
+    "Course objectives\nUnderstand classes\nUnderstand inheritance"
+  ],
+  "output": "course_objectives.json",
+  "downloads": [
+    {
+      "label": "CSV للجدول",
+      "url": "/download/reports/course_objectives-20260630-120000.csv"
+    },
+    {
+      "label": "HTML Report",
+      "url": "/download/reports/course_objectives-20260630-120000.html"
+    }
+  ]
+}

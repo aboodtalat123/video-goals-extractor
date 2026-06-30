@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-goals-extractor"
+version = "0.1.0"
+description = "A local web app and CLI for extracting slide screenshots and learning goals from course videos."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=0.40.0",
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "python-multipart>=0.0.9"
+]
+
+[project.scripts]
+video-goals = "course_slide_extractor.cli:main"
+video-goals-web = "course_slide_extractor.web:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
